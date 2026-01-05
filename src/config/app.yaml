@@ -1,0 +1,4 @@
+app:
+  name: event-system
+  env: local
+  port: 8088
